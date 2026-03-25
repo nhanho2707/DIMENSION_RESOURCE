@@ -1,0 +1,2 @@
+# DIMENSION_RESOURCE
+Hosting file
